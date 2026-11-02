@@ -28,7 +28,7 @@ EstateIQ locks after the PC has been idle for the time you choose (10 minutes un
 - The connection is encrypted with a certificate from a private authority EstateIQ makes on your PC. It's limited to home-network addresses, so it can't vouch for any website. The Android app is told about it at pairing, so nothing needs installing in the phone's settings.
 - **The phone's own copy** is the PC's encrypted vault, encrypted once more with a key held in the phone's secure hardware (Android Keystore). A copied file is useless anywhere else.
 - **Fingerprint unlock** never stores your password on the phone. It uses a random secret protected by a Keystore key that needs a fresh fingerprint for every use, and that Android deletes when the phone's fingerprints change.
-- Serial and document numbers are masked on the phone until a fingerprint shows them.
+- Serial and document numbers, where things are kept, and values are hidden on the phone until a fingerprint or the phone's screen lock shows them, for 5 minutes at a time.
 - Removing a phone, changing the master password or restoring a backup turns fingerprint unlock off for every phone.
 
 ## Updates

@@ -25,10 +25,15 @@ The app keeps its **own encrypted copy** of the whole inventory, photos and docu
 
 The PC must be on, with EstateIQ running (it can be closed to the notification area), for the phone to sync.
 
-## Fingerprint unlock and serial numbers
+## Fingerprint unlock and private details
 
 - Tick **Unlock with my fingerprint next time** when unlocking with your password, and a fingerprint unlocks it after that. The password always works too.
-- **Serial numbers and document numbers are masked** in the app (••••18) until a fingerprint or the phone's screen lock shows them for 5 minutes. Editing, copying a serial number and printing a report ask for it too.
+- A phone is easier to lose than a PC, so the app hides **serial and document numbers** (••••18), **where things are kept** and **what they're worth** (prices and values show as •••). Places, the walkthrough and safe checks stay locked too.
+- Tap **Show** at the top of the page and use your fingerprint or the phone's screen lock: everything shows for 5 minutes, then hides again. Editing an item, copying a serial number and printing a report ask for it too. On the PC, at home, everything shows as it is.
+
+## Help
+
+Tap **?** at the top of any page or dialog, or **More › Help**, for the user guide at that topic. It opens full screen; **✕** goes back.
 
 ## Photos and barcodes
 

@@ -6,6 +6,10 @@ Releases from 0.15.0 on are published at [EstateIQ-releases](https://github.com/
 
 ## November 1 — EstateIQ
 
+### 0.15.2
+- **A built-in user guide.** Press **F1** anywhere, or click **?** on a page or dialog, and the guide opens at that topic: in its own window on the PC, full screen in the phone app (**More › Help**). Contents, search and screenshots.
+- **The phone app hides where things are kept and what they're worth**, as it already did serial numbers. Tap **Show** and use your fingerprint or screen lock to see them for 5 minutes. Places, the walkthrough and safe checks stay locked until then.
+
 ### 0.15.1
 - **Accessories follow their firearm**: gear mounted on a firearm is kept wherever that firearm is stored, and moves with it. Its edit form says where, instead of asking. Taken off the firearm, an accessory can be kept anywhere again.
 - **Saving is more reliable** when an antivirus or backup program holds the data file for a moment.

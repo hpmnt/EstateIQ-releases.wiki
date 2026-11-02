@@ -12,6 +12,10 @@ EstateIQ **locks** itself after the PC has been idle for a while (10 minutes unl
 
 Moving from another PC? Click **Restore a backup** on the first screen instead. See [Reports and backups](Reports-and-Backups).
 
+## Help
+
+Press **F1** anywhere in EstateIQ, or click **?** at the top of a page or dialog, and the built-in user guide opens at that topic, in its own window next to EstateIQ. **Help** at the bottom of the sidebar opens it too.
+
 ## The window
 
 ![EstateIQ's overview](images/overview.png)
