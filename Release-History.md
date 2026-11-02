@@ -1,0 +1,91 @@
+Everything that changed in each version, newest first. EstateIQ began as a firearm inventory called **Ironroll**, became **Armory Desk**, and became **EstateIQ** in 0.14.0 when it grew to cover the whole household. Dates are when each version was built (2026).
+
+Releases from 0.15.0 on are published at [EstateIQ-releases](https://github.com/hpmnt/EstateIQ-releases/releases). Earlier versions were private builds.
+
+---
+
+## November 1 — EstateIQ
+
+### 0.15.0
+- **EstateIQ updates itself.** It checks this site for a new version every 4 hours, downloads it in the background, and installs it while it's in the notification area and the PC isn't being used, or when you quit it. Then it starts again by itself. See [Installing EstateIQ](Installing-EstateIQ#updates).
+  - Only updates **signed with EstateIQ's release key** are installed, and the download must match its signed checksum.
+  - **Settings › Updates** shows your version, has **Check now** and **Restart and update**, and turns automatic updates off. Nothing about your inventory is sent.
+- The first version published on GitHub.
+
+### 0.14.3
+- **Schedule upkeep from the Upkeep page**: **Schedule** asks what it's for (a household thing or the house itself), then suggests its tasks from the library. In the **Library**, every entry has **Schedule…** too.
+- **Last done**: when adding tasks, enter when they were last done, and the next one is counted from then.
+- **Next due**: set a task's next due date under **Edit**. It holds until the task is logged as done. An *As needed* task with a date is a one-time job.
+
+### 0.14.2
+- Tall photos now show whole in an item's photo frame, instead of only their top part.
+
+### 0.14.1
+- The phone app now loads new screens from the PC right after a sync. Before, a window left open during the sync kept the old screens until the app was restarted.
+
+### 0.14.0
+- **Armory Desk is now EstateIQ**, with a new icon: a house over a ledger. Your vault, paired phones, settings and backups carry over by themselves on the first start, and the same password opens it. Backups are now `.estateiq` files; `.armorydesk` and `.ironroll` backups still restore.
+
+## November 1 — the whole household
+
+### 0.13.0
+- **Vehicles**: mileage (or engine hours for a boat or riding mower) with its history, upkeep by months or miles, whichever comes first, and registration and inspection dates with **Renewed…** and **Passed…**.
+- **Documents** page: documents grouped by whose they are, what to renew soon, and a printable list for an emergency binder.
+- **Supplies and the Shopping list**: counts with a reorder point; low supplies go on the shopping list by themselves, grouped by store.
+
+### 0.12.0
+- **Upkeep**: schedules for household things and the house itself, from a library of what makers' manuals and safety agencies say each needs, with sources; service entries with who did it and what it cost.
+- **Walkthrough**: claim readiness room by room, and a walkthrough on the phone to tick off, photograph and add what's in each room.
+- **Room photos** on places, **replacement cost** on items, and the **claim inventory** report.
+
+### 0.11.0
+- **The whole household**: items in categories with fields of their own (appliances, electronics, furniture, valuables, tools, vehicles, documents, consumables).
+- **Places**: where things are kept, as a tree of rooms and storage spots.
+- **Warranties and owner's manuals** on every item.
+- **Hide the Armory** behind the master password.
+
+## November 1 — maintenance and records
+
+### 0.10.1
+- The phone app fits the screen on large phones and with larger text: five tabs at the bottom, with the rest under **More**.
+
+### 0.10.0
+- **Maintenance**: each firearm gets a cleaning checklist summarized from its maker's owner's manual, plus **parts that wear** tracked by rounds and days.
+- **Who has it**: firearms and gear lent out, at the gunsmith or in a vehicle.
+- **Safe check**, **insurance coverage**, **accuracy groups** on range trips, **12-month charts**, the **estate packet**, the **acquisition & disposition record**, **import from a spreadsheet**, and **automatic backups**.
+
+## October 31 — the phone app grows up
+
+### 0.9.2
+- **Runs in the notification area**: closing the window keeps EstateIQ running so phones can sync; it can also start with Windows.
+
+### 0.9.1
+- **Swipe between photos** on an item's page. Photos and documents are removed only under Edit.
+
+### 0.9.0
+- **Ammunition market prices**: per-caliber prices you set, and online price checks from the phone by barcode.
+
+### 0.8.0 – 0.8.2
+- **Share reports** by email or any app, with a **sharing log** of every report that leaves.
+- Reports restyled as formal documents.
+- The barcode scanner reads more barcodes, with a light, zoom and **photo of the barcode**.
+
+### 0.7.0 – 0.7.1
+- **Barcode scanning**, with online lookup from the phone (only the barcode number is sent).
+- **Coming up**, **value history**, **find anything**, the ammunition **shopping list** and the **quick range log**.
+- **Serial numbers masked** in the phone app until a fingerprint shows them.
+
+### 0.6.0 – 0.6.1
+- **The phone app works away from home**, with its own encrypted copy of the inventory that syncs with the PC.
+- The **Heritage** look: walnut, parchment and aged brass.
+
+## October 27–30 — the beginning
+
+### 0.5.x
+- **Fingerprint unlock** in the phone app, and the phone app **updates itself** from the PC.
+
+### 0.4.0
+- The **Android app**, paired with a QR code and pinned to your PC.
+
+### 0.1 – 0.3
+- **Ironroll**, then **Armory Desk**: an encrypted inventory of firearms, ammunition and gear, with photos, documents, a range logbook, insurance reports, encrypted backups and phone access over the home Wi-Fi.

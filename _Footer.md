@@ -1,0 +1,1 @@
+© 2026 EstateIQ. All rights reserved. · [Download](https://github.com/hpmnt/EstateIQ-releases/releases/latest) · [Report a bug](https://github.com/hpmnt/EstateIQ-releases/issues) · [Security policy](https://github.com/hpmnt/EstateIQ-releases/security/policy)

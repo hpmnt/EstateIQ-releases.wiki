@@ -1,0 +1,40 @@
+# Privacy and security
+
+EstateIQ holds some of the most private things you have: serial numbers, documents, valuables, where they're kept and firearms. It's built so that only you can read them.
+
+## What leaves your PC
+
+- **Nothing about your inventory**, ever, unless you share a report yourself.
+- **Update checks**: the PC asks this site for the latest version number every few hours, and downloads a new installer when there is one. You can turn this off in **Settings › Updates**.
+- **Barcode lookups** (phone app only, after you agree once): when you scan a barcode EstateIQ doesn't know, or check ammunition prices, the phone sends **only the barcode number** to UPCitemdb.com.
+- **Your phone** talks only to your own PC, over your home network. There is no EstateIQ server, no account and no cloud.
+
+## Encryption
+
+- Every item, photo, document and backup is encrypted with **AES-256-GCM**.
+- A random key does the encrypting. That key is itself locked with your master password using **scrypt**, which makes guessing passwords slow.
+- Your password is never stored, and **a forgotten password can't be recovered**, by anyone.
+- Changing the password is instant. Older backups still open with the password they were made with.
+- Documents you open in another program are decrypted to a temporary file that's deleted when EstateIQ locks or quits. The only other unencrypted files EstateIQ writes are ones you ask for: PDFs, CSV exports and "save a copy".
+
+## Locking
+
+EstateIQ locks after the PC has been idle for the time you choose (10 minutes unless you change it), when Windows locks and when the PC sleeps. It can also lock when the window is minimized. The PC and each phone lock separately.
+
+## Phones
+
+- **Phone access is off** until you turn it on. Then EstateIQ answers home-network addresses only; nothing is opened on your router.
+- Only phones **paired with a one-time QR code** on the PC get in, and each needs your master password. Repeated wrong passwords are slowed down.
+- The connection is encrypted with a certificate from a private authority EstateIQ makes on your PC. It's limited to home-network addresses, so it can't vouch for any website. The Android app is told about it at pairing, so nothing needs installing in the phone's settings.
+- **The phone's own copy** is the PC's encrypted vault, encrypted once more with a key held in the phone's secure hardware (Android Keystore). A copied file is useless anywhere else.
+- **Fingerprint unlock** never stores your password on the phone. It uses a random secret protected by a Keystore key that needs a fresh fingerprint for every use, and that Android deletes when the phone's fingerprints change.
+- Serial and document numbers are masked on the phone until a fingerprint shows them.
+- Removing a phone, changing the master password or restoring a backup turns fingerprint unlock off for every phone.
+
+## Updates
+
+Updates are accepted only if they're **signed with EstateIQ's own release key**, which never leaves the maintainer's PC, and the downloaded installer matches the signed checksum. An installer that's been changed, even one posted on this site, is not installed.
+
+## Reporting a security problem
+
+Please report security problems **privately**: see [Feedback and security reports](Feedback-and-Security) and the [Security Policy](https://github.com/hpmnt/EstateIQ-releases/security/policy).

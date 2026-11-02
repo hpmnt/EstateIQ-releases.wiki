@@ -1,0 +1,64 @@
+# Household and places
+
+## Household items
+
+![A household item: photos, serial number, warranty, values](images/item.png)
+
+Every item has a name, kind, make and model, **serial number**, quantity, condition and status (owned, loaned out, in repair, sold, given away…), photos, receipts and manuals, where it's kept, what you paid and what it's worth now. Each category adds fields of its own:
+
+| Category | Its own fields |
+| --- | --- |
+| Appliances & home systems | installed, fuel, filter size, who services it |
+| Electronics | MAC address, IMEI, specs |
+| Furniture & décor | material, dimensions |
+| Valuables & collectibles | metal, stones or medium, maker or artist, certificate number, appraiser |
+| Tools & outdoor | power, battery platform |
+| Vehicles | VIN, year, plate, mileage, registration and inspection dates, insurer |
+| Documents | document number, whose, issued, expires, where the original is kept |
+| Consumables | how many on hand, reorder point, size, where to buy |
+
+Also on each item:
+
+- **Warranty** end date and who honors it, shown as *Covered* or *Ended*, and under **Coming up** before it ends.
+- **Value history**: appraisals and estimates over time, and a **replacement cost** (what it would cost new today), which insurers often ask for.
+- **Who it goes to**, for your estate.
+- **Photos**: set the cover photo, rotate, swipe through them, and open them full screen.
+
+![The household list](images/household.png)
+
+## Places
+
+![Places: the tree of rooms and what's in each](images/places.png)
+
+**Places** shows where things are kept, as a tree: *House › Office › Fire safe*, *Garage › Shelf 2*. Each place shows what's in it and in the places inside it, with their total value, plus room photos and notes. Click **Claim list** on a place for a claim inventory of just that room or building.
+
+## Walkthrough and insurance claims
+
+**Walkthrough** shows how ready your home is for an insurance claim: the share of things with a photo, a value and a receipt, overall and room by room. A walkthrough of a room, best done with the phone in hand, lets you:
+
+- tick off what's there,
+- photograph anything that has no photo yet,
+- add what isn't listed, right where it is,
+- take room photos, which are kept on the place.
+
+Each walkthrough is saved as a dated record.
+
+The **claim inventory** (Reports, or **Claim list** on a place) lists the whole home or one place, room by room: room photos, a photo of each thing, serial numbers, purchase details, value now, replacement cost and how many receipts are on file, with a summary by room and what happened and when.
+
+## Vehicles
+
+![A vehicle: mileage, registration, upkeep by months or miles](images/vehicle.png)
+
+Vehicles keep their **mileage** (or **engine hours** for a boat or riding mower) with its history and how much it's driven a month. [Upkeep](Upkeep) is due by months or miles, whichever comes first, and a service entry's odometer reading becomes the new mileage. **Renewed…** and **Passed…** set the next registration or inspection date and log what it cost.
+
+## Documents
+
+![Documents grouped by person, with what to renew](images/documents.png)
+
+**Documents** groups passports, licenses, titles, deeds, wills and policies by whose they are, with their numbers, where each original is kept and a scan of each. It shows what to renew soon (a passport 9 months ahead, other documents 4 months, registrations 6 weeks). **Renewed…** keeps the new date, number, cost and scan. **Print list** makes a list of every document and vehicle for an emergency binder; numbers show only their last four digits unless you ask for them in full.
+
+## Supplies and the shopping list
+
+![The shopping list, grouped by store](images/shopping.png)
+
+Consumables (filters, batteries, light bulbs, cleaning supplies…) keep a count and a reorder point. When a supply runs low it goes on the **Shopping list** by itself, grouped by where you buy it. Add anything else by hand. **Bought…** adds to the count and takes it off the list, and **Copy** puts the list in a note or a message.
