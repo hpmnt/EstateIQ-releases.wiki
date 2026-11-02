@@ -6,6 +6,10 @@ Releases from 0.15.0 on are published at [EstateIQ-releases](https://github.com/
 
 ## November 1 — EstateIQ
 
+### 0.15.1
+- **Accessories follow their firearm**: gear mounted on a firearm is kept wherever that firearm is stored, and moves with it. Its edit form says where, instead of asking. Taken off the firearm, an accessory can be kept anywhere again.
+- **Saving is more reliable** when an antivirus or backup program holds the data file for a moment.
+
 ### 0.15.0
 - **EstateIQ updates itself.** It checks this site for a new version every 4 hours, downloads it in the background, and installs it while it's in the notification area and the PC isn't being used, or when you quit it. Then it starts again by itself. See [Installing EstateIQ](Installing-EstateIQ#updates).
   - Only updates **signed with EstateIQ's release key** are installed, and the download must match its signed checksum.
