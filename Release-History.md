@@ -6,6 +6,10 @@ Releases from 0.15.0 on are published at [EstateIQ-releases](https://github.com/
 
 ## November 3 — maps
 
+### 0.16.1
+- **Satellite view**: **Satellite** at the top right of any map shows aerial photos, with town and road names when zoomed out and sharp enough close up to pick out a single house. **Map** goes back, and each PC and phone remembers the choice. The pictures come from the U.S. Geological Survey (United States only).
+- **Phone app 0.9.3** shows satellite view too.
+
 ### 0.16.0
 - **Maps**: give a place a pin on the map, such as your house, a cabin, a storage unit or the bank with your safe deposit box. Search for an address or click the spot, and drag the pin to fine-tune it. Everything kept there shows at that pin, and a thing kept elsewhere (a boat at the marina) can have its own pin. See [Household and places](Household-and-Places#maps).
 - **The Household map**: every pin with what's there and what it's worth, following the filters you've chosen.

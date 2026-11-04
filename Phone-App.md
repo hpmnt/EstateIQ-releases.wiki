@@ -37,7 +37,7 @@ Tap **?** at the top of any page or dialog, or **More › Help**, for the user g
 
 ## Maps
 
-Tap **Map** under the filters on the Household page to see where things are, or drop a pin for a place or a thing while you're standing there (**Edit › On the map**, then tap the map). Maps need phone app 0.9.2 or newer, which the PC offers by itself. Like other private details, maps stay hidden until you tap **Show**.
+Tap **Map** under the filters on the Household page to see where things are, or drop a pin for a place or a thing while you're standing there (**Edit › On the map**, then tap the map). Tap **Satellite** on a map for aerial photos. Maps need phone app 0.9.2 or newer, and satellite view 0.9.3; the PC offers the update by itself. Like other private details, maps stay hidden until you tap **Show**.
 
 ## Photos and barcodes
 
