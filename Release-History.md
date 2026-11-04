@@ -6,6 +6,9 @@ Releases from 0.15.0 on are published at [EstateIQ-releases](https://github.com/
 
 ## November 3 — maps
 
+### 0.16.4
+- The **Beta** label also shows on the lock screen, in the window's title, and on the phone app's Overview.
+
 ### 0.16.3
 - **EstateIQ is now an open beta.** A **Beta** label sits next to the name, and Settings shows the version as "beta". Please report anything odd, and keep automatic backups on.
 
