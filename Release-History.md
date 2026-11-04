@@ -1,10 +1,13 @@
-Everything that changed in each version, newest first. EstateIQ began as a firearm inventory called **Ironroll**, became **Armory Desk**, and became **EstateIQ** in 0.14.0 when it grew to cover the whole household. Dates are when each version was built (2026).
+Everything that changed in each version, newest first. EstateIQ is in **open beta**. EstateIQ began as a firearm inventory called **Ironroll**, became **Armory Desk**, and became **EstateIQ** in 0.14.0 when it grew to cover the whole household. Dates are when each version was built (2026).
 
 Releases from 0.15.0 on are published at [EstateIQ-releases](https://github.com/hpmnt/EstateIQ-releases/releases). Earlier versions were private builds.
 
 ---
 
 ## November 3 — maps
+
+### 0.16.3
+- **EstateIQ is now an open beta.** A **Beta** label sits next to the name, and Settings shows the version as "beta". Please report anything odd, and keep automatic backups on.
 
 ### 0.16.2
 - **Pull down to sync** in the phone app: pull any page down from its top and let go at **Release to sync**. A spinner shows while it syncs, then whether it worked. (Pulling on a map still moves the map.)

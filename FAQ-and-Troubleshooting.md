@@ -2,6 +2,9 @@
 
 ## Questions
 
+**Is EstateIQ finished?**
+It's in open beta: almost everything works, but you may meet rough edges. Keep automatic backups on, and please report anything odd. See [Feedback and security reports](Feedback-and-Security).
+
 **I forgot my master password. Can you reset it?**
 No. Your data is encrypted with it, and nobody, including EstateIQ's makers, can open the vault or a backup without it. That's what keeps a stolen PC or backup drive useless to a thief. Keep the password written down somewhere safe; the estate packet can say where.
 

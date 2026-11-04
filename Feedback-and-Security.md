@@ -1,6 +1,6 @@
 # Feedback and security reports
 
-Reports are what make EstateIQ better. Please send anything that goes wrong, feels confusing or could be better. Small things too.
+EstateIQ is in **open beta**: your reports are what turn it into a finished product. Please send anything that goes wrong, feels confusing or could be better. Small things too.
 
 ## Reporting a bug
 
