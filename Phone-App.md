@@ -25,6 +25,8 @@ The app keeps its **own encrypted copy** of the whole inventory, photos and docu
 
 The PC must be on, with EstateIQ running (it can be closed to the notification area), for the phone to sync.
 
+To sync right away, **pull any page down** from its top and let go at **Release to sync**: a spinner shows while it syncs, then whether it worked. **Sync now** on the Overview does the same.
+
 ## Fingerprint unlock and private details
 
 - Tick **Unlock with my fingerprint next time** when unlocking with your password, and a fingerprint unlocks it after that. The password always works too.

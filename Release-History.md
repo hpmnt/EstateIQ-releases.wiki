@@ -6,6 +6,9 @@ Releases from 0.15.0 on are published at [EstateIQ-releases](https://github.com/
 
 ## November 3 — maps
 
+### 0.16.2
+- **Pull down to sync** in the phone app: pull any page down from its top and let go at **Release to sync**. A spinner shows while it syncs, then whether it worked. (Pulling on a map still moves the map.)
+
 ### 0.16.1
 - **Satellite view**: **Satellite** at the top right of any map shows aerial photos, with town and road names when zoomed out and sharp enough close up to pick out a single house. **Map** goes back, and each PC and phone remembers the choice. The pictures come from the U.S. Geological Survey (United States only).
 - **Phone app 0.9.3** shows satellite view too.
