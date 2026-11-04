@@ -32,6 +32,20 @@ Also on each item:
 
 **Places** shows where things are kept, as a tree: *House › Office › Fire safe*, *Garage › Shelf 2*. Each place shows what's in it and in the places inside it, with their total value, plus room photos and notes. Click **Claim list** on a place for a claim inventory of just that room or building.
 
+## Maps
+
+![The Household map: pins on a street map, and what's at one of them](images/map.png)
+
+Give a place a pin on the map: your house, a cabin, a storage unit, the bank with your safe deposit box (**Places › Edit › On the map › Drop a pin…**). Type an address and click **Find**, or click the map where it is, and drag the pin to fine-tune it. Everything kept there, and in the rooms and safes inside it, shows at that pin. A thing kept somewhere else (a boat at the marina, a trailer at the farm) can have **its own pin** (**Edit › On the map**).
+
+- **The Household map**: the pin button next to Cards and Table (in the phone app, **Map** under the filters) shows every pin, with the filters you've chosen. Click a pin for what's there and what it's worth; click a thing to open it.
+- **Filter by where it's kept**: the **Everywhere** list on the Household page (and on Firearms, Ammunition and Gear) shows only what's in one place, including the places inside it, or what has no place yet.
+- An item's page shows **On the map**, with a link to open the spot in OpenStreetMap.
+
+The map pictures come from **OpenStreetMap** while a map is open, and an address search sends what you type there. They see which area you look at, but nothing about your inventory. In the phone app, maps and pins stay hidden until you tap **Show**.
+
+![Dropping a pin for the house](images/map-pin.png)
+
 ## Walkthrough and insurance claims
 
 **Walkthrough** shows how ready your home is for an insurance claim: the share of things with a photo, a value and a receipt, overall and room by room. A walkthrough of a room, best done with the phone in hand, lets you:

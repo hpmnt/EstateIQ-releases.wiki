@@ -6,10 +6,10 @@
 No. Your data is encrypted with it, and nobody, including EstateIQ's makers, can open the vault or a backup without it. That's what keeps a stolen PC or backup drive useless to a thief. Keep the password written down somewhere safe; the estate packet can say where.
 
 **Does EstateIQ upload my inventory anywhere?**
-No. There's no account, no cloud and no server. The PC only checks this site for updates, and the phone app sends a barcode number to UPCitemdb.com only when you look one up. See [Privacy and security](Privacy-and-Security).
+No. There's no account, no cloud and no server. The PC only checks this site for updates and loads map pictures from OpenStreetMap while a map is open, and the phone app sends a barcode number to UPCitemdb.com only when you look one up. See [Privacy and security](Privacy-and-Security).
 
 **Do I need an internet connection?**
-No. Everything works offline. Updates and online barcode lookups need it.
+No. Everything works offline. Updates, maps and online barcode lookups need it.
 
 **Can I use it without the firearms part?**
 Yes. Just don't add any firearms, or turn on **Hide the Armory** in **Settings › Security** to keep that part out of sight until you show it with your password.

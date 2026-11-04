@@ -35,6 +35,10 @@ The PC must be on, with EstateIQ running (it can be closed to the notification a
 
 Tap **?** at the top of any page or dialog, or **More › Help**, for the user guide at that topic. It opens full screen; **✕** goes back.
 
+## Maps
+
+Tap **Map** under the filters on the Household page to see where things are, or drop a pin for a place or a thing while you're standing there (**Edit › On the map**, then tap the map). Maps need phone app 0.9.2 or newer, which the PC offers by itself. Like other private details, maps stay hidden until you tap **Show**.
+
 ## Photos and barcodes
 
 - Add photos to an item straight from the camera, or pick a batch from the photo library.

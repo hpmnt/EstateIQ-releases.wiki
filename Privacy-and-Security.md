@@ -6,6 +6,7 @@ EstateIQ holds some of the most private things you have: serial numbers, documen
 
 - **Nothing about your inventory**, ever, unless you share a report yourself.
 - **Update checks**: the PC asks this site for the latest version number every few hours, and downloads a new installer when there is one. You can turn this off in **Settings › Updates**.
+- **Maps**: while a map is open, its pictures load from OpenStreetMap, and an address search sends what you type there. They see the area you look at, never your inventory.
 - **Barcode lookups** (phone app only, after you agree once): when you scan a barcode EstateIQ doesn't know, or check ammunition prices, the phone sends **only the barcode number** to UPCitemdb.com.
 - **Your phone** talks only to your own PC, over your home network. There is no EstateIQ server, no account and no cloud.
 

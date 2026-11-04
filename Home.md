@@ -13,7 +13,7 @@ EstateIQ keeps a record of what you own: furniture, electronics, appliances, val
 ## What EstateIQ does
 
 - **Household inventory**: things you own, in categories with fields of their own, with photos, serial numbers, receipts, manuals, warranties, value history and who it goes to. See [Household and places](Household-and-Places).
-- **Places**: where everything is kept, as a tree (House › Primary bedroom › Fire safe), with room photos.
+- **Places and maps**: where everything is kept, as a tree (House › Primary bedroom › Fire safe), with room photos, and a pin on the map for each property, so you can see where things are and filter by where they're kept.
 - **Ready for an insurance claim**: a room-by-room walkthrough, how ready each room is for a claim, and a **claim inventory** PDF with photos, serial numbers, values and replacement cost.
 - **Upkeep**: schedules from a library of what makers' manuals and safety agencies say your furnace, water heater, smoke alarms, gutters, mower or car need, and how often. See [Upkeep](Upkeep).
 - **Vehicles, documents and supplies**: mileage-based service, registration and inspection dates, passports and policies to renew, and a shopping list that fills itself.
@@ -24,7 +24,7 @@ EstateIQ keeps a record of what you own: furniture, electronics, appliances, val
 
 ## Private by design
 
-Everything is encrypted with your master password, and there is no account, no cloud and no server. The PC only goes online to check for updates, and sends nothing about your inventory. See [Privacy and security](Privacy-and-Security).
+Everything is encrypted with your master password, and there is no account, no cloud and no server. The PC only goes online to check for updates and for map pictures while a map is open, and sends nothing about your inventory. See [Privacy and security](Privacy-and-Security).
 
 ## Pages
 

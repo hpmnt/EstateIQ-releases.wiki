@@ -4,6 +4,15 @@ Releases from 0.15.0 on are published at [EstateIQ-releases](https://github.com/
 
 ---
 
+## November 3 — maps
+
+### 0.16.0
+- **Maps**: give a place a pin on the map, such as your house, a cabin, a storage unit or the bank with your safe deposit box. Search for an address or click the spot, and drag the pin to fine-tune it. Everything kept there shows at that pin, and a thing kept elsewhere (a boat at the marina) can have its own pin. See [Household and places](Household-and-Places#maps).
+- **The Household map**: every pin with what's there and what it's worth, following the filters you've chosen.
+- **Filter by where it's kept** on the Household, Firearms, Ammunition and Gear pages: one place and the places inside it, or what has no place yet.
+- **Phone app 0.9.2** shows maps too, and drops pins with a tap. Like other private details, they stay hidden until you tap **Show**.
+- The map pictures come from OpenStreetMap while a map is open, and an address search sends what you type there. Nothing about your inventory is sent.
+
 ## November 1 — EstateIQ
 
 ### 0.15.2
