@@ -4,6 +4,14 @@ Releases from 0.15.0 on are published at [EstateIQ-releases](https://github.com/
 
 ---
 
+## November 4 — new phone app
+
+### 0.17.0
+- **New phone app, registered with Google** (com.hpmnt.estateiq), as Android will require for apps installed outside an app store. It still installs from your PC and updates itself from it.
+- The older phone app can't update to the new one; its Overview says how to switch: pair the phone again (which installs the new app), then uninstall the old one.
+- **Pin things with the phone's GPS**: **Here** next to *On the map*, or **My location** in the pin map.
+- The phone app targets Android 16.
+
 ## November 3 — maps
 
 ### 0.16.4

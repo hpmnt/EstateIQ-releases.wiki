@@ -47,6 +47,8 @@ The map pictures come from **OpenStreetMap** (satellite pictures from the **USGS
 
 ![Dropping a pin for the house](images/map-pin.png)
 
+**Use the phone's GPS.** In the phone app, tap **Here** next to **On the map** to pin a thing or place where you're standing, or **My location** in the pin map. Android asks once whether EstateIQ may use the location (choose *While using the app*). It's used only for the pin, only when you tap, and never leaves your phone and PC. Indoors GPS can be off by more than a few metres, so check the pin.
+
 ## Walkthrough and insurance claims
 
 **Walkthrough** shows how ready your home is for an insurance claim: the share of things with a photo, a value and a receipt, overall and room by room. A walkthrough of a room, best done with the phone in hand, lets you:

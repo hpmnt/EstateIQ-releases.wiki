@@ -15,6 +15,8 @@ Each phone is paired once. Paired phones are listed in Settings, where you can r
 
 > **Samsung phones:** **Auto Blocker** (Settings › Security and privacy) stops apps from being installed outside the Galaxy Store, including EstateIQ's updates. Turn it off while you install or update the app, then turn it back on. The app reminds you.
 
+> **Had the app before EstateIQ 0.17?** That older app can't update to the new one, and its Overview says so. Pair the phone again as above, which installs the new app, then uninstall the old one. Nothing is lost: the phone only keeps a copy of what's on your PC.
+
 ## Working away from home
 
 The app keeps its **own encrypted copy** of the whole inventory, photos and documents included, so it opens, unlocks and edits anywhere. Whenever it can reach the PC it **syncs** both ways:

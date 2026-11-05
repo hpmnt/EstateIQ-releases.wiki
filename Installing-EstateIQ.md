@@ -27,7 +27,7 @@ EstateIQ updates itself:
 - It installs by itself, with no installer screens, while EstateIQ is **in the notification area by the clock and the PC hasn't been used for 10 minutes**, or when you **quit** EstateIQ. Then EstateIQ starts again by itself, back in the notification area if that's where it was.
 - To install it right away, click **Restart and update** in **Settings › Updates**, on the Overview, or in the menu of EstateIQ's icon by the clock.
 - **Check now** in **Settings › Updates** checks immediately. You can turn automatic updates off there too.
-- Updating never touches your vault, your backups or your paired phones. Each new version also brings the matching phone app, and the phone offers to update itself the next time it reaches the PC.
+- Updating never touches your vault, your backups or your paired phones. Each new version also brings the matching phone app, which phones offer to install.
 
 What changed in each version is on the [Release history](Release-History) page.
 
