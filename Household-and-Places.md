@@ -30,7 +30,7 @@ Also on each item:
 
 ![Places: the tree of rooms and what's in each](images/places.png)
 
-**Places** shows where things are kept, as a tree: *House › Office › Fire safe*, *Garage › Shelf 2*. Each place shows what's in it and in the places inside it, with their total value, plus room photos and notes. Click **Claim list** on a place for a claim inventory of just that room or building.
+**Places** shows where things are kept, as a tree: *House › Office › Fire safe*, *Garage › Shelf 2*. Each place shows what's in it and in the places inside it, with their total value, plus room photos, notes and the place's map (its own pin, or the pin of the house it's in). Click **Claim list** on a place for a claim inventory of just that room or building.
 
 ## Maps
 

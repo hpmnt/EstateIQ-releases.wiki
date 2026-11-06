@@ -4,6 +4,11 @@ Releases from 0.15.0 on are published at [EstateIQ-releases](https://github.com/
 
 ---
 
+## November 6 — maps on Places
+
+### 0.18.1
+- Each place on the Places page shows its map above what's kept there: its own pin, or the pin of the place it's in (a garage shows the house), plus things with pins of their own. A place with no pin offers **Drop a pin…**.
+
 ## November 5 — security update
 
 ### 0.18.0
