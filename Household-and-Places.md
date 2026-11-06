@@ -43,7 +43,7 @@ Give a place a pin on the map: your house, a cabin, a storage unit, the bank wit
 - An item's page shows **On the map**, with a link to open the spot in OpenStreetMap.
 - **Satellite view**: **Satellite** at the top right of any map shows aerial photos instead, sharp enough close up to pick out a single house, and **Map** goes back. Each PC and phone remembers the choice. The satellite pictures come from the U.S. Geological Survey and cover the United States only.
 
-The map pictures come from **OpenStreetMap** (satellite pictures from the **USGS**) while a map is open, and an address search sends what you type there. They see which area you look at, but nothing about your inventory. In the phone app, maps and pins stay hidden until you tap **Show**.
+The map pictures come from **OpenStreetMap** (satellite pictures from **Mapbox**, or the **USGS** if Mapbox's don't load) while a map is open, and an address search sends what you type there. They see which area you look at, but nothing about your inventory. In the phone app, maps and pins stay hidden until you tap **Show**.
 
 ![Dropping a pin for the house](images/map-pin.png)
 

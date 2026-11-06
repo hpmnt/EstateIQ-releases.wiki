@@ -4,6 +4,12 @@ Releases from 0.15.0 on are published at [EstateIQ-releases](https://github.com/
 
 ---
 
+## November 5 — newer satellite view
+
+### 0.17.1
+- **Newer, sharper satellite view** from Mapbox, with street names. If Mapbox's pictures don't load, the map falls back to the USGS photos.
+- Phone app 1.0.1 updates itself from your PC to show them.
+
 ## November 4 — new phone app
 
 ### 0.17.0
