@@ -4,6 +4,19 @@ Releases from 0.15.0 on are published at [EstateIQ-releases](https://github.com/
 
 ---
 
+## November 5 — security update
+
+### 0.18.0
+- Reviewed against NIST guidance (SP 800-63B-4, 800-52r2, 800-53, 800-218).
+- **Master passwords**: at least 15 characters, checked against a blocklist; a shorter existing password gets a suggestion on the Overview.
+- **PBKDF2-HMAC-SHA256** (NIST-approved) locks the vault key from now on; older vaults move over at the next password change.
+- **Security log** under Reports & backup: unlocks, failed unlocks, pairing, password changes, restores.
+- Restoring over an existing vault asks for its current password (or logs that it's forgotten).
+- Phone connections use AES-GCM only; the PC's certificate keys are encrypted with Windows (DPAPI).
+- Reports are made in memory, never in a temporary file. Backup restore refuses crafted zip files.
+- Phone app 1.0.2: no screenshots or recent-apps previews; pairing secret kept in secure hardware.
+- Electron 44.10.2 (security fixes).
+
 ## November 5 — newer satellite view
 
 ### 0.17.1

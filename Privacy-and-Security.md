@@ -13,7 +13,11 @@ EstateIQ holds some of the most private things you have: serial numbers, documen
 ## Encryption
 
 - Every item, photo, document and backup is encrypted with **AES-256-GCM**.
-- A random key does the encrypting. That key is itself locked with your master password using **scrypt**, which makes guessing passwords slow.
+- A random key does the encrypting. That key is itself locked with your master password using **PBKDF2-HMAC-SHA256** (600,000 rounds, a NIST-approved method), which makes guessing passwords slow. Vaults made before 0.18 use scrypt until the password is next changed.
+- The master password must be at least **15 characters**. Common passphrases, repeated or in-order characters and the app's own name are turned down (NIST SP 800-63B-4). If yours is older and shorter, the Overview suggests changing it.
+- The **Security log** (Reports & backup) lists unlocks, wrong passwords, pairing and removing phones, password changes and restored backups.
+- Phone connections use only NIST-approved AES-GCM encryption (TLS 1.2 or 1.3). The PC's phone certificate keys are stored encrypted with your Windows account.
+- The phone app blocks screenshots and recent-apps previews.
 - Your password is never stored, and **a forgotten password can't be recovered**, by anyone.
 - Changing the password is instant. Older backups still open with the password they were made with.
 - Documents you open in another program are decrypted to a temporary file that's deleted when EstateIQ locks or quits. The only other unencrypted files EstateIQ writes are ones you ask for: PDFs, CSV exports and "save a copy".
