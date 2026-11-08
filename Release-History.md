@@ -4,6 +4,12 @@ Releases from 0.15.0 on are published at [EstateIQ-releases](https://github.com/
 
 ---
 
+## November 8 — your own satellite map token
+
+### 0.18.2
+- No map token is built in any more. Satellite pictures need your own free Mapbox public token (**Settings › Satellite maps**); without one, maps show street maps only. Secret tokens are refused.
+- The USGS satellite fallback is removed.
+
 ## November 6 — maps on Places
 
 ### 0.18.1
