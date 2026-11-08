@@ -4,6 +4,14 @@ Releases from 0.15.0 on are published at [EstateIQ-releases](https://github.com/
 
 ---
 
+## November 8 — sets and their parts
+
+### 0.23.0
+- **Sets**: a drum kit, dining set or sectional can have **parts**, each with its own serial number, value and photos (**Add a part** on the set's page, or **Part of a set** in a piece's Edit).
+- The set's page shows its parts and the set total; values count once everywhere.
+- **Replace the whole set**: a claim and the insurance inventory list the set as one line, with every part and serial named under it.
+- Parts are kept where the set is.
+
 ## November 8 — more categories, and your own
 
 ### 0.22.0

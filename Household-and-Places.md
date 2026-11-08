@@ -31,6 +31,8 @@ Every item has a name, kind, make and model, **serial number**, quantity, condit
 | Animals | breed, born, sex, registry, brand or tag, vet, microchip or registration # |
 | Consumables | how many on hand, reorder point, size, where to buy |
 
+**Sets and their parts.** A drum kit, a dining set, a sectional: add the set as one item, then **Add a part** on its page for each piece (its own serial number, value, photos). The set shows the **set total** (parts plus anything entered on the set itself). Set **Replace the whole set** in its Edit and a claim lists it as one line at that cost, with the parts and serials named under it; without it the parts add up. Parts are kept where the set is.
+
 **Your own categories.** For anything that doesn't fit, click **+ Category** at the end of the category chips (or **Settings › Your categories**): a name, an icon, kinds to suggest and the details to fill in (text, number, money or date). It works like a built-in category everywhere, including reports and phones. A category with things in it can't be removed until they're moved. The chips show only categories you have something in.
 
 Also on each item:
