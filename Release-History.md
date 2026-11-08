@@ -4,6 +4,12 @@ Releases from 0.15.0 on are published at [EstateIQ-releases](https://github.com/
 
 ---
 
+## November 8 — places that are also things you own
+
+### 0.19.0
+- A place can be linked to the item it is (a food trailer, a camper, a shed, a gun safe): **Edit › Also something you own?** The item keeps the value, VIN, receipt and upkeep; the place shows it with its value beside the contents', the item shows what's inside, and totals count it once.
+- Moving the item moves the place and everything in it. A place's claim list includes the place itself.
+
 ## November 8 — add items from a place
 
 ### 0.18.3
