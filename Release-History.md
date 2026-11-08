@@ -4,6 +4,12 @@ Releases from 0.15.0 on are published at [EstateIQ-releases](https://github.com/
 
 ---
 
+## November 8 — add items from a place
+
+### 0.18.3
+- **Add item** on each place in Places adds a household item, firearm, ammunition or gear already kept there, and stays on the place so you can add the next one.
+- Fixed: the place map drew on top of dialogs opened from the Places page.
+
 ## November 8 — your own satellite map token
 
 ### 0.18.2
