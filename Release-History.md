@@ -4,6 +4,15 @@ Releases from 0.15.0 on are published at [EstateIQ-releases](https://github.com/
 
 ---
 
+## November 8 — campers, trailers and sheds
+
+### 0.21.0
+- New categories **Campers & trailers** (towed: VIN, plate, length, GVWR, hitch, axles and tires, registration, inspection) and **Sheds & outbuildings** (movable buildings: size, what it sits on, anchoring, permit, insurer).
+- Each of Vehicles, Campers & trailers, Sheds & outbuildings and Real estate shows a one-line definition under **Kind**; the guide has a **Which category?** table.
+- Real estate gains **Buildings on it** for a shop or barn built on a foundation.
+- A place can be added as a camper or trailer or a shed (**Edit › Also something you own?**).
+- Trailers show their registration and inspection on their page, in Coming up and with vehicles under Documents.
+
 ## November 8 — real estate
 
 ### 0.20.0

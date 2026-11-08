@@ -14,7 +14,9 @@ Every item has a name, kind, make and model, **serial number**, quantity, condit
 | Valuables & collectibles | metal, stones or medium, maker or artist, certificate number, appraiser |
 | Tools & outdoor | power, battery platform |
 | Vehicles | VIN, year, plate, mileage, registration and inspection dates, insurer |
-| Real estate | Parcel # (APN), address, acres, how title is held, deed, assessed value, property tax due, mortgage and loan balance, insurer |
+| Campers & trailers | VIN, year, plate, length, GVWR, hitch, axles and tires, registration and inspection dates, insurer |
+| Sheds & outbuildings | size, when set, built or sold by, walls and roof, what it sits on, anchoring, power and water, permit, insurer |
+| Real estate | Parcel # (APN), address, acres, buildings on it, how title is held, deed, assessed value, property tax due, mortgage and loan balance, insurer |
 | Documents | document number, whose, issued, expires, where the original is kept |
 | Consumables | how many on hand, reorder point, size, where to buy |
 
@@ -62,6 +64,17 @@ The map pictures come from **OpenStreetMap** (and satellite pictures from **Mapb
 Each walkthrough is saved as a dated record.
 
 The **claim inventory** (Reports, or **Claim list** on a place) lists the whole home or one place, room by room: room photos, a photo of each thing, serial numbers, purchase details, value now, replacement cost and how many receipts are on file, with a summary by room and what happened and when.
+
+## Vehicles, trailers, sheds or real estate?
+
+| Category | What makes it one | Examples |
+| --- | --- | --- |
+| Vehicles | Has its own engine; you drive or ride it (miles or hours) | Car, truck, ATV, boat, motorhome, riding mower, tractor |
+| Campers & trailers | No engine; it's towed. VIN, usually a plate and registration | Travel trailer, fifth wheel, food trailer, utility or cargo trailer |
+| Sheds & outbuildings | A building that can be moved (skids, blocks, prefab, container) | Portable shed or shop, shipping container, greenhouse |
+| Real estate | Land and what's built onto it; sold with the land | House, acreage, a shop on a slab, pole barn |
+
+Quick test for a building: if you sold the land, would it go with it automatically? Then it's part of the real estate: list it under the property's **Buildings on it** and keep it as a place inside the property, with no value of its own (the property's value already includes it). Otherwise it's a shed or outbuilding with its own value.
 
 ## Real estate
 
