@@ -14,6 +14,7 @@ Every item has a name, kind, make and model, **serial number**, quantity, condit
 | Valuables & collectibles | metal, stones or medium, maker or artist, certificate number, appraiser |
 | Tools & outdoor | power, battery platform |
 | Vehicles | VIN, year, plate, mileage, registration and inspection dates, insurer |
+| Real estate | Parcel # (APN), address, acres, how title is held, deed, assessed value, property tax due, mortgage and loan balance, insurer |
 | Documents | document number, whose, issued, expires, where the original is kept |
 | Consumables | how many on hand, reorder point, size, where to buy |
 
@@ -61,6 +62,10 @@ The map pictures come from **OpenStreetMap** (and satellite pictures from **Mapb
 Each walkthrough is saved as a dated record.
 
 The **claim inventory** (Reports, or **Claim list** on a place) lists the whole home or one place, room by room: room photos, a photo of each thing, serial numbers, purchase details, value now, replacement cost and how many receipts are on file, with a summary by room and what happened and when.
+
+## Real estate
+
+Your land and buildings. In **Places**, open the property (a top-level place), click **Edit**, and under **Also something you own?** pick **Add it as real estate (land, house)…**. Its page shows the **value, loan balance and equity**, the **property tax** due date (with a **Paid…** button; it shows in Coming up), the parcel number, how title is held and where the deed is kept. It's in the estate packet and the Overview's estimated value, but **not** in contents claims or the insurance inventory, because a home policy covers the dwelling separately.
 
 ## Vehicles
 

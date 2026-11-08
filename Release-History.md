@@ -4,6 +4,14 @@ Releases from 0.15.0 on are published at [EstateIQ-releases](https://github.com/
 
 ---
 
+## November 8 — real estate
+
+### 0.20.0
+- New household category **Real estate**: parcel number, address, acres, how title is held, deed, assessed value, property tax due date, mortgage and loan balance, insurer.
+- Link a property place to it (**Edit › Also something you own? › Add it as real estate…**). Its page shows value, owed and equity; the place shows the property's value and equity.
+- Property tax due dates show in Coming up and Documents, with **Paid…**. Documents lists your real estate.
+- Real estate is kept out of contents claims, the insurance inventory and the claim-readiness score; it's in the estate packet and the Overview's estimated value.
+
 ## November 8 — places that are also things you own
 
 ### 0.19.0
