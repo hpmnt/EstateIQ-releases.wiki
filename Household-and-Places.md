@@ -20,7 +20,18 @@ Every item has a name, kind, make and model, **serial number**, quantity, condit
 | Sheds & outbuildings | size, when set, built or sold by, walls and roof, what it sits on, anchoring, power and water, permit, insurer |
 | Real estate | Parcel # (APN), address, acres, buildings on it, how title is held, deed, assessed value, property tax due, mortgage and loan balance, insurer |
 | Documents | document number, whose, issued, expires, where the original is kept |
+| Musical instruments | year made, finish, case, changes and repairs, appraiser |
+| Music & media | records, CDs, tapes, 8-tracks, movies, games: artist, label, year, pressing, condition grade, catalog # |
+| Books & papers | author, publisher, year, edition, condition grade, ISBN; comics, maps, family Bibles, letters |
+| Clothing & accessories | size, material, color |
+| Sports & fitness | size or fit, power |
+| Kitchen & dining | pattern, pieces, material |
+| Baby & kids | expiration date (car seats, shown under Coming up), size or age range |
+| Medical & mobility | who it's for, prescribed or fitted by, supplies from, paid by insurance |
+| Animals | breed, born, sex, registry, brand or tag, vet, microchip or registration # |
 | Consumables | how many on hand, reorder point, size, where to buy |
+
+**Your own categories.** For anything that doesn't fit, click **+ Category** at the end of the category chips (or **Settings › Your categories**): a name, an icon, kinds to suggest and the details to fill in (text, number, money or date). It works like a built-in category everywhere, including reports and phones. A category with things in it can't be removed until they're moved. The chips show only categories you have something in.
 
 Also on each item:
 

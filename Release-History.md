@@ -4,6 +4,13 @@ Releases from 0.15.0 on are published at [EstateIQ-releases](https://github.com/
 
 ---
 
+## November 8 — more categories, and your own
+
+### 0.22.0
+- Nine new categories: **Musical instruments**, **Music & media** (records, CDs, tapes, 8-tracks, movies, games), **Books & papers**, **Clothing & accessories**, **Sports & fitness**, **Kitchen & dining**, **Baby & kids** (car seat expiration dates in Coming up), **Medical & mobility** and **Animals**.
+- **Make your own categories** with their own kinds and details: **+ Category** on the Possessions page or **Settings › Your categories**.
+- The category chips show only categories you have something in.
+
 ## November 8 — Household is now Possessions
 
 ### 0.21.1
