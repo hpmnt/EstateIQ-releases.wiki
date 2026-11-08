@@ -3,7 +3,7 @@
 - [Feature sheet](Feature-Sheet)
 - [Installing EstateIQ](Installing-EstateIQ)
 - [Getting started](Getting-Started)
-- [Household and places](Household-and-Places)
+- [Possessions and places](Household-and-Places)
 - [Upkeep](Upkeep)
 - [The Armory](The-Armory)
 - [Phone app](Phone-App)

@@ -20,7 +20,7 @@ Press **F1** anywhere in EstateIQ, or click **?** at the top of a page or dialog
 
 ![EstateIQ's overview](images/overview.png)
 
-- The **sidebar** on the left has the household pages (Household, Places, Upkeep, Documents, Shopping list, Walkthrough), the **Armory** (Firearms, Ammunition, Gear, Logbook, Maintenance, Safe check), and **Reports & backup** and **Settings**.
+- The **sidebar** on the left has the everyday pages (Possessions, Places, Upkeep, Documents, Shopping list, Walkthrough), the **Armory** (Firearms, Ammunition, Gear, Logbook, Maintenance, Safe check), and **Reports & backup** and **Settings**.
 - The **Overview** shows what's **coming up** (warranties ending, documents expiring, upkeep and cleanings due), totals and values, and a search box that finds anything by name, serial number, model or barcode.
 
 ## Add your places
@@ -29,7 +29,7 @@ Start with where things are kept. Open **Places** and click **Add a place**: *Ho
 
 ## Add your first items
 
-Click **Add item** at the top of the Overview or Household page:
+Click **Add item** at the top of the Overview or Possessions page:
 
 1. Pick a **category** (Appliances & home systems, Electronics, Furniture, Valuables, Tools & outdoor, Vehicles, Documents, Consumables or Everything else). Each has its own fields, such as the VIN and mileage for a vehicle or where the original is kept for a document.
 2. Fill in what you know: name, make and model, **serial number**, where it's kept, when and where you bought it, what you paid, and what it's worth.

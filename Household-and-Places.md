@@ -1,8 +1,10 @@
-# Household and places
+# Possessions and places
 
-## Household items
+## Possessions
 
-![A household item: photos, serial number, warranty, values](images/item.png)
+Everything you own that isn't in the Armory: furniture, electronics, jewelry, tools, vehicles, campers and trailers, sheds, real estate, documents and supplies. (Before 0.21.1 this page was called Household.)
+
+![An item: photos, serial number, warranty, values](images/item.png)
 
 Every item has a name, kind, make and model, **serial number**, quantity, condition and status (owned, loaned out, in repair, sold, given away…), photos, receipts and manuals, where it's kept, what you paid and what it's worth now. Each category adds fields of its own:
 
@@ -27,7 +29,7 @@ Also on each item:
 - **Who it goes to**, for your estate.
 - **Photos**: set the cover photo, rotate, swipe through them, and open them full screen.
 
-![The household list](images/household.png)
+![The Possessions list](images/household.png)
 
 ## Places
 
@@ -37,12 +39,12 @@ Also on each item:
 
 ## Maps
 
-![The Household map: pins on a street map, and what's at one of them](images/map.png)
+![The Possessions map: pins on a street map, and what's at one of them](images/map.png)
 
 Give a place a pin on the map: your house, a cabin, a storage unit, the bank with your safe deposit box (**Places › Edit › On the map › Drop a pin…**). Type an address and click **Find**, or click the map where it is, and drag the pin to fine-tune it. Everything kept there, and in the rooms and safes inside it, shows at that pin. A thing kept somewhere else (a boat at the marina, a trailer at the farm) can have **its own pin** (**Edit › On the map**).
 
-- **The Household map**: the pin button next to Cards and Table (in the phone app, **Map** under the filters) shows every pin, with the filters you've chosen. Click a pin for what's there and what it's worth; click a thing to open it.
-- **Filter by where it's kept**: the **Everywhere** list on the Household page (and on Firearms, Ammunition and Gear) shows only what's in one place, including the places inside it, or what has no place yet.
+- **The Possessions map**: the pin button next to Cards and Table (in the phone app, **Map** under the filters) shows every pin, with the filters you've chosen. Click a pin for what's there and what it's worth; click a thing to open it.
+- **Filter by where it's kept**: the **Everywhere** list on the Possessions page (and on Firearms, Ammunition and Gear) shows only what's in one place, including the places inside it, or what has no place yet.
 - An item's page shows **On the map**, with a link to open the spot in OpenStreetMap.
 - **Satellite view**: **Satellite** at the top right of any map shows aerial photos instead, sharp enough close up to pick out a single house, and **Map** goes back. Each PC and phone remembers the choice. The satellite pictures come from the U.S. Geological Survey and cover the United States only.
 

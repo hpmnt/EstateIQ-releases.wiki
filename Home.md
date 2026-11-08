@@ -10,11 +10,11 @@ EstateIQ keeps a record of what you own: furniture, electronics, appliances, val
 
 ---
 
-![EstateIQ's overview: what's coming up, household and Armory totals](images/overview.png)
+![EstateIQ's overview: what's coming up, possessions and Armory totals](images/overview.png)
 
 ## What EstateIQ does
 
-- **Household inventory**: things you own, in categories with fields of their own, with photos, serial numbers, receipts, manuals, warranties, value history and who it goes to. See [Household and places](Household-and-Places).
+- **Possessions**: things you own, in categories with fields of their own, with photos, serial numbers, receipts, manuals, warranties, value history and who it goes to. See [Possessions and places](Household-and-Places).
 - **Places and maps**: where everything is kept, as a tree (House › Primary bedroom › Fire safe), with room photos, and a pin on the map for each property, so you can see where things are and filter by where they're kept.
 - **Ready for an insurance claim**: a room-by-room walkthrough, how ready each room is for a claim, and a **claim inventory** PDF with photos, serial numbers, values and replacement cost.
 - **Upkeep**: schedules from a library of what makers' manuals and safety agencies say your furnace, water heater, smoke alarms, gutters, mower or car need, and how often. See [Upkeep](Upkeep).
@@ -33,7 +33,7 @@ Everything is encrypted with your master password, and there is no account, no c
 - [Feature sheet](Feature-Sheet): every feature on one page, to print or share
 - [Installing EstateIQ](Installing-EstateIQ): requirements, installing, updates, uninstalling
 - [Getting started](Getting-Started): your password, your first items and places
-- [Household and places](Household-and-Places): items, places, the walkthrough, claims, vehicles, documents and supplies
+- [Possessions and places](Household-and-Places): items, places, the walkthrough, claims, vehicles, documents and supplies
 - [Upkeep](Upkeep): schedules, the library and service history
 - [The Armory](The-Armory): firearms, ammunition, gear, the logbook, maintenance and safe checks
 - [Phone app](Phone-App): pairing, working away from home, fingerprint unlock and barcodes

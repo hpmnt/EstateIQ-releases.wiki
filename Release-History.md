@@ -4,6 +4,12 @@ Releases from 0.15.0 on are published at [EstateIQ-releases](https://github.com/
 
 ---
 
+## November 8 — Household is now Possessions
+
+### 0.21.1
+- The **Household** page is now called **Possessions**, since it holds trailers, sheds, vehicles and land as well as what's in the house. Nothing else changed; your items and places are the same.
+- Reports say **Personal Property** (the insurance term) instead of Household Property. Documents not tied to one person are listed under **Whole family**.
+
 ## November 8 — campers, trailers and sheds
 
 ### 0.21.0

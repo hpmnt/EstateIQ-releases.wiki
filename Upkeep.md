@@ -6,7 +6,7 @@
 
 ## Scheduling upkeep
 
-Click **Schedule** on the Upkeep page and pick what it's for: one of your household things, or your **house** itself (for the gutters, roof and chimney). EstateIQ then suggests what it needs from the **upkeep library**:
+Click **Schedule** on the Upkeep page and pick what it's for: one of your possessions, or your **house** itself (for the gutters, roof and chimney). EstateIQ then suggests what it needs from the **upkeep library**:
 
 ![Scheduling upkeep for a water heater from the library](images/upkeep-schedule.png)
 
