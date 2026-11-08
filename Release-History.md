@@ -4,6 +4,12 @@ Releases from 0.15.0 on are published at [EstateIQ-releases](https://github.com/
 
 ---
 
+## November 8 — phone: Possessions shows your items again
+
+### 0.23.1
+- Phone app: **Possessions** always opens on your items. Before, if the map had been turned on, it stayed on and filled the screen, and the only way back was a small **Cards** button.
+- On a phone, the map view now lists the items under a shorter map.
+
 ## November 8 — sets and their parts
 
 ### 0.23.0
