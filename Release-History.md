@@ -4,6 +4,13 @@ Releases from 0.15.0 on are published at [EstateIQ-releases](https://github.com/
 
 ---
 
+## November 8 — phone edits stick
+
+### 0.23.2
+- Phone app: a new **value** saved on the phone (the current value of a house, a car, anything) is kept. Before, the PC never took it, so the next sync put the old value back.
+- Details edited on the phone and on the PC are merged one by one: changing the assessed value on the phone and the tax due date on the PC keeps both.
+- Places edited on the phone (a house's upkeep, its note, its name) are merged field by field too, so they aren't skipped when the PC saved the place later.
+
 ## November 8 — phone: Possessions shows your items again
 
 ### 0.23.1
