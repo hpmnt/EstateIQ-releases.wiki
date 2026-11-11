@@ -4,6 +4,11 @@ Releases from 0.15.0 on are published at [EstateIQ-releases](https://github.com/
 
 ---
 
+## November 11 — the loading screen on phones too
+
+### 0.24.1 (phone app 1.0.3)
+- The phone app shows the same EstateIQ loading screen as the PC while it starts, then fades into the app.
+
 ## November 11 — a loading screen, and updates like FabKeep's
 
 ### 0.24.0
