@@ -22,10 +22,11 @@ The first time EstateIQ starts, it asks you to choose a master password. See [Ge
 
 EstateIQ updates itself:
 
-- It checks this site for a new version **shortly after it starts**, then **every 4 hours** while it runs. It asks only for the latest version number; nothing about your inventory is sent.
-- A new version downloads in the background. Before it's used, EstateIQ checks that it was **signed with EstateIQ's release key** and that the download is complete and unchanged. Anything else is thrown away.
-- It installs by itself, with no installer screens, while EstateIQ is **in the notification area by the clock and the PC hasn't been used for 10 minutes**, or when you **quit** EstateIQ. Then EstateIQ starts again by itself, back in the notification area if that's where it was.
-- To install it right away, click **Restart and update** in **Settings › Updates**, on the Overview, or in the menu of EstateIQ's icon by the clock.
+- It checks this site for a new version **shortly after it starts**, then **every hour** while it runs (or every 4 hours, 12 hours or day: **Settings › Updates › Check every**), and again after the PC wakes up. It asks only for the latest version number; nothing about your inventory is sent.
+- A new version downloads in the background, and an **Update available** window shows the download. **Hide** puts it away until the update is ready. Before it's used, EstateIQ checks that it was **signed with EstateIQ's release key** and that the download is complete and unchanged. Anything else is thrown away.
+- Once it's ready, the window counts down **10 seconds**, then EstateIQ closes, installs the update with no installer screens and opens again by itself. Click **Restart now** to skip the countdown. If a form is open (an item you're editing), the countdown waits until you close it, so nothing you typed is lost.
+- **Later** leaves it for when you **quit** EstateIQ, or for when EstateIQ is **in the notification area by the clock and the PC hasn't been used for 10 minutes**. You can also install it any time with **Restart and update** in **Settings › Updates**, on the Overview, or in the menu of EstateIQ's icon by the clock.
+- After an update, a **What's new** window lists what changed since the version you had. **Settings › Updates › What's new** shows it again.
 - **Check now** in **Settings › Updates** checks immediately. You can turn automatic updates off there too.
 - Updating never touches your vault, your backups or your paired phones. Each new version also brings the matching phone app, which phones offer to install.
 

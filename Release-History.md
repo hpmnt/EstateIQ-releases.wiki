@@ -4,6 +4,14 @@ Releases from 0.15.0 on are published at [EstateIQ-releases](https://github.com/
 
 ---
 
+## November 11 — a loading screen, and updates like FabKeep's
+
+### 0.24.0
+- **Loading screen**: EstateIQ shows a splash with its logo while it starts, then opens on a finished window.
+- **Update window**: a new version shows an **Update available** window with the download, then a 10-second countdown before EstateIQ restarts to install it (**Restart now**, or **Later** to install it when you quit). It waits while a form is open.
+- **What's new** after an update: the changes since the version you had (also in Settings › Updates).
+- Checks for updates every hour by default (Settings › Updates › Check every: hour, 4 hours, 12 hours or day), and after the PC wakes up.
+
 ## November 8 — phone edits stick
 
 ### 0.23.2

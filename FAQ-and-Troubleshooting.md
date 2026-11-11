@@ -27,7 +27,7 @@ EstateIQ has one master password for the household. Anyone who knows it can use 
 Make a backup on the old PC, install EstateIQ on the new one, and click **Restore a backup** on the first screen. Then pair your phones again. See [Reports and backups](Reports-and-Backups).
 
 **Where do I see what changed in an update?**
-On the [Release history](Release-History) page, and in the notes of each [release](https://github.com/hpmnt/EstateIQ-releases/releases).
+EstateIQ shows a **What's new** window after it updates, and **Settings › Updates › What's new** shows it again. Every version is also on the [Release history](Release-History) page and in the notes of each [release](https://github.com/hpmnt/EstateIQ-releases/releases).
 
 **EstateIQ used to be called Armory Desk (or Ironroll).**
 Yes, same app. Its data is copied over to the new name the first time EstateIQ starts, paired phones included, and old backups still restore.
@@ -38,7 +38,7 @@ Yes, same app. Its data is copied over to the new name the first time EstateIQ s
 The installer is new and not yet widely downloaded. Click **More info → Run anyway**, but only for an installer from the official [Releases page](https://github.com/hpmnt/EstateIQ-releases/releases).
 
 **An update hasn't installed.**
-It installs while EstateIQ is in the notification area and the PC hasn't been used for 10 minutes, or when you quit EstateIQ. To install it now, click **Restart and update** in **Settings › Updates**. If Settings shows *Couldn't check for updates*, check the PC's internet connection and try **Check now**.
+If you chose **Later** in the update window, it installs when you quit EstateIQ, or while EstateIQ is in the notification area and the PC hasn't been used for 10 minutes. To install it now, click **Restart and update** in **Settings › Updates**. If Settings shows *Couldn't check for updates*, check the PC's internet connection and try **Check now**.
 
 **My phone can't reach the PC.**
 - The PC must be on with EstateIQ running (in the notification area is fine), and phone access turned on in **Settings › Phone & tablet access**.
