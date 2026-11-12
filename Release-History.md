@@ -6,11 +6,14 @@ Releases from 0.15.0 on are published at [EstateIQ-releases](https://github.com/
 
 ## November 11 — several alike add up
 
+### 0.24.3
+- Supplies (Consumables) count all of them too: their prices are for one, multiplied by what's on hand, so their value follows as you use them up and restock. None left: worth nothing.
+
 ### 0.24.2
 - An item with a quantity (8 lights) counts all of them: its prices are for one, and its page shows the total and the price of one ("$463.92 · $57.99 each × 8") for price paid, replacement cost and current value.
 - Totals, lists, sorting by value, the overview, insurance coverage, trends and every report (inventory, claim, item record, estate packet) count all of them too.
 - In the form, under each price: "For one. All 8: $463.92". Value history and appraisals are for one, with the total shown.
-- Supplies counted on hand (Consumables) and land are not multiplied.
+- Supplies counted on hand (Consumables) and land are not multiplied (supplies are, from 0.24.3).
 
 ## November 11 — the loading screen on phones too
 
