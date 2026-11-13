@@ -4,6 +4,11 @@ Releases from 0.15.0 on are published at [EstateIQ-releases](https://github.com/
 
 ---
 
+## November 13 — ammunition prices from a page
+
+### 0.27.0
+- **Read prices from a page**: in Ammunition › Prices, pick a caliber, then give the AI a screenshot (or PDF) of a price-comparison site or a store's search. It reads each listing's store, rounds, price and price per round; other calibers and out-of-stock listings start unticked, far-off prices are left out, and you can limit it to one bullet weight. Use the middle price or the average as the caliber's market price. The AI reads prices, it never makes them up; the screenshot isn't kept.
+
 ## November 13 — more AI: rooms, questions, manuals, upkeep and claims
 
 ### 0.26.1
