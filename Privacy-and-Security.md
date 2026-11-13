@@ -8,6 +8,7 @@ EstateIQ holds some of the most private things you have: serial numbers, documen
 - **Update checks**: the PC asks this site for the latest version number every few hours, and downloads a new installer when there is one. You can turn this off in **Settings › Updates**.
 - **Maps**: while a map is open, its pictures load from OpenStreetMap (satellite pictures from Mapbox, only if you've added your own Mapbox token), and an address search sends what you type there. They see the area you look at, never your inventory.
 - **Barcode lookups** (phone app only, after you agree once): when you scan a barcode EstateIQ doesn't know, or check ammunition prices, the phone sends **only the barcode number** to UPCitemdb.com.
+- **AI** (off unless you set it up under **Settings › AI**): when you click **Read a receipt** or **Suggest from photos**, that one receipt picture or those few photos go to *your own* AI server, and nothing else. With LM Studio or Ollama on the same PC, nothing leaves it. A server on another computer can usually see and keep what you send; a plain `http://` address to another computer has to be allowed first, since photos would cross the network unencrypted. The server's key stays on the PC, encrypted with your Windows account, and isn't in backups or on phones. Each request is noted in the security log.
 - **Your phone** talks only to your own PC, over your home network. There is no EstateIQ server, no account and no cloud.
 
 ## Encryption

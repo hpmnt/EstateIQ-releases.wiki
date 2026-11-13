@@ -26,7 +26,7 @@ EstateIQ keeps a record of what you own: furniture, electronics, appliances, val
 
 ## Private by design
 
-Everything is encrypted with your master password, and there is no account, no cloud and no server. The PC only goes online to check for updates and for map pictures while a map is open, and sends nothing about your inventory. See [Privacy and security](Privacy-and-Security).
+Everything is encrypted with your master password, and there is no account, no cloud and no server. The PC only goes online to check for updates and for map pictures while a map is open, and sends nothing about your inventory. The optional AI uses your own AI server (like LM Studio on the same PC) and only gets the receipt or photos you send it. See [Privacy and security](Privacy-and-Security).
 
 ## Pages
 

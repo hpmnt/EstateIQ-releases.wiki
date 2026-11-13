@@ -4,6 +4,15 @@ Releases from 0.15.0 on are published at [EstateIQ-releases](https://github.com/
 
 ---
 
+## November 13 — AI reads receipts and photos
+
+### 0.25.0
+- **AI, with your own server.** Under Settings › AI, point EstateIQ at LM Studio or Ollama on your PC, or a vLLM or other OpenAI-compatible server, and pick a model that can read pictures. Off until you set it up.
+- **Read a receipt**: when adding or editing an item, reads the store, date, receipt number and each thing bought (make, model, serial, how many, price of one). Pick which line is this item, check what it found, and click Fill in.
+- **Suggest from photos**: looks at up to 4 photos and suggests a name, category, kind, and the make, model and serial when they can be read on a label or plate.
+- It only suggests: nothing is saved until you save the item. Only the receipt or photos you choose are sent, never your inventory; each request is noted in the security log. The server's key stays on the PC, encrypted with your Windows account, and isn't in backups or on phones. A plain http:// server on another computer has to be allowed first.
+- A brand-new vault no longer opens with "EstateIQ was updated".
+
 ## November 11 — several alike add up
 
 ### 0.24.3
