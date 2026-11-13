@@ -4,6 +4,13 @@ Releases from 0.15.0 on are published at [EstateIQ-releases](https://github.com/
 
 ---
 
+## November 13 — Find prices
+
+### 0.28.0
+- **Find prices**: in Ammunition › Prices, pick a caliber and click **Find prices…**. EstateIQ opens AmmoSeek on it in its own window; click **Use these prices** in the bar at the top and your AI reads the listings. Check them and use the middle price or the average. You can sort or filter the page first, or go to a store's page in the address box.
+- The window is kept apart from EstateIQ: its own browsing session, no downloads, no pop-ups, nothing from your vault. It closes when EstateIQ locks.
+- Pages are cut down to their listings before the AI reads them, so price sites with long menus work.
+
 ## November 13 — ammunition prices from a page
 
 ### 0.27.0
