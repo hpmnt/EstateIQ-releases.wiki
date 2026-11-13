@@ -4,6 +4,16 @@ Releases from 0.15.0 on are published at [EstateIQ-releases](https://github.com/
 
 ---
 
+## November 13 — more AI: rooms, questions, manuals, upkeep and claims
+
+### 0.26.0
+- **List a room from its photos**: on a place, **List from photos** has the AI list what it sees, to add as drafts (tagged "ai draft") with counts and categories you can fix first. Things already recorded there start unticked.
+- **Ask about your inventory**: **Ask** on the Overview takes plain questions ("What's in the garage worth over $500?", "Which warranties end this year?"). Only the question goes to the AI; EstateIQ runs the search itself and shows how it searched.
+- **Ask the manual**: on an item with a PDF manual, **Ask** finds the pages that fit and answers from them, naming the page.
+- **Upkeep for unknown things**: when the library has nothing that matches, **Ask AI for the closest match**.
+- **Claim description**: **Draft with AI** in the claim inventory drafts the description of the loss, printed at the top of the claim.
+- **PDF receipts** can now be read by **Read a receipt**.
+
 ## November 13 — AI reads receipts and photos
 
 ### 0.25.1
