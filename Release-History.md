@@ -6,6 +6,10 @@ Releases from 0.15.0 on are published at [EstateIQ-releases](https://github.com/
 
 ## November 13 — more AI: rooms, questions, manuals, upkeep and claims
 
+### 0.26.1
+- **Ask** answers "how many" questions with the number: "How many rounds of 5.45 do I have?" shows 4,280 rounds, with each lot's rounds beside it. Things kept several alike count their pieces, and "what is it all worth" questions lead with the total.
+- Ask's search matches whole words from their start, so "9mm" no longer finds 5.45×39mm.
+
 ### 0.26.0
 - **List a room from its photos**: on a place, **List from photos** has the AI list what it sees, to add as drafts (tagged "ai draft") with counts and categories you can fix first. Things already recorded there start unticked.
 - **Ask about your inventory**: **Ask** on the Overview takes plain questions ("What's in the garage worth over $500?", "Which warranties end this year?"). Only the question goes to the AI; EstateIQ runs the search itself and shows how it searched.
