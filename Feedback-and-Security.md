@@ -7,7 +7,7 @@ EstateIQ is in **open beta**: your reports are what turn it into a finished prod
 Bugs are reported on the **[issue tracker](https://github.com/hpmnt/EstateIQ-releases/issues)**.
 
 1. Search the existing issues first. If your bug is already there, add a 👍 or a comment.
-2. Otherwise click **New issue › Bug report** and fill in the form: your EstateIQ version (**Settings › Updates**), where it happens (PC or phone), what happened, the steps to make it happen, and how often.
+2. Otherwise click **New issue › Bug report** and fill in the form: your EstateIQ version (**Settings › App & updates**), where it happens (PC or phone), what happened, the steps to make it happen, and how often.
 
 You need a free GitHub account to post. **Issues are public.** Don't post serial numbers, document numbers, addresses, photos of your belongings, your password or a backup file. Describe the problem with made-up items instead, and cover private details in screenshots.
 

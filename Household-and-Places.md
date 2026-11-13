@@ -33,7 +33,7 @@ Every item has a name, kind, make and model, **serial number**, quantity, condit
 
 **Sets and their parts.** A drum kit, a dining set, a sectional: add the set as one item, then **Add a part** on its page for each piece (its own serial number, value, photos). The set shows the **set total** (parts plus anything entered on the set itself). Set **Replace the whole set** in its Edit and a claim lists it as one line at that cost, with the parts and serials named under it; without it the parts add up. Parts are kept where the set is.
 
-**Your own categories.** For anything that doesn't fit, click **+ Category** at the end of the category chips (or **Settings › Your categories**): a name, an icon, kinds to suggest and the details to fill in (text, number, money or date). It works like a built-in category everywhere, including reports and phones. A category with things in it can't be removed until they're moved. The chips show only categories you have something in.
+**Your own categories.** For anything that doesn't fit, click **+ Category** at the end of the category chips (or **Settings › Categories**): a name, an icon, kinds to suggest and the details to fill in (text, number, money or date). It works like a built-in category everywhere, including reports and phones. A category with things in it can't be removed until they're moved. The chips show only categories you have something in.
 
 Also on each item:
 
@@ -61,7 +61,7 @@ Give a place a pin on the map: your house, a cabin, a storage unit, the bank wit
 - An item's page shows **On the map**, with a link to open the spot in OpenStreetMap.
 - **Satellite view**: **Satellite** at the top right of any map shows aerial photos instead, sharp enough close up to pick out a single house, and **Map** goes back. Each PC and phone remembers the choice. The satellite pictures come from the U.S. Geological Survey and cover the United States only.
 
-The map pictures come from **OpenStreetMap** (and satellite pictures from **Mapbox**, if you add your own free Mapbox public token under **Settings › Satellite maps**) while a map is open, and an address search sends what you type there. They see which area you look at, but nothing about your inventory. In the phone app, maps and pins stay hidden until you tap **Show**.
+The map pictures come from **OpenStreetMap** (and satellite pictures from **Mapbox**, if you add your own free Mapbox public token under **Settings › Maps**) while a map is open, and an address search sends what you type there. They see which area you look at, but nothing about your inventory. In the phone app, maps and pins stay hidden until you tap **Show**.
 
 ![Dropping a pin for the house](images/map-pin.png)
 

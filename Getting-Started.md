@@ -46,4 +46,4 @@ Have a lot of items in a spreadsheet already? **Reports & backup › Import from
 - **Set up upkeep** for the furnace, water heater and smoke alarms from **Upkeep › Schedule**. See [Upkeep](Upkeep).
 - **Pair your phone** to take photos and scan barcodes around the house. See [Phone app](Phone-App).
 - If others see your screen, turn on **Hide the Armory** in **Settings › Security**. Firearms, ammunition and gear then stay out of sight until you show them with your password.
-- **Keep EstateIQ running in the background** (Settings › Running in the background) so phones can sync and updates install while you're away.
+- **Keep EstateIQ running in the background** (Settings › App & updates) so phones can sync and updates install while you're away.

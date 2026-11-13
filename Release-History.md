@@ -6,6 +6,9 @@ Releases from 0.15.0 on are published at [EstateIQ-releases](https://github.com/
 
 ## November 13 — AI reads receipts and photos
 
+### 0.25.1
+- Settings are centered, in tabs: General, Security, Categories, Estate, Phone, Maps, AI, and App & updates. EstateIQ opens the tab you used last.
+
 ### 0.25.0
 - **AI, with your own server.** Under Settings › AI, point EstateIQ at LM Studio or Ollama on your PC, or a vLLM or other OpenAI-compatible server, and pick a model that can read pictures. Off until you set it up.
 - **Read a receipt**: when adding or editing an item, reads the store, date, receipt number and each thing bought (make, model, serial, how many, price of one). Pick which line is this item, check what it found, and click Fill in.

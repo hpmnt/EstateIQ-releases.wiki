@@ -53,5 +53,5 @@ Optics, magazines, lights, holsters and more, optionally **mounted on** a firear
 
 - **Insurance coverage**: your collection's value against your policy's firearm theft limit and per-item limit, what's on a rider and the gap.
 - **Acquisition & disposition record**: every firearm in the order acquired, from whom, and where it went, as a PDF or CSV.
-- **Estate packet**: for your executor. Contacts, where the keys and the master password are kept (never the password itself), who gets each item, NFA transfer notes and what to check before handing anything over. Fill it in under **Settings › Estate & emergency**.
+- **Estate packet**: for your executor. Contacts, where the keys and the master password are kept (never the password itself), who gets each item, NFA transfer notes and what to check before handing anything over. Fill it in under **Settings › Estate**.
 - **One-item record**: a large serial number and all photos, for a police report.

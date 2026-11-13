@@ -6,7 +6,7 @@ It needs an **Android 11 or newer** phone and the PC on the **same home Wi-Fi** 
 
 ## Pairing a phone
 
-1. On the PC, open **Settings › Phone & tablet access** and turn on **Use EstateIQ on your phone**. If Windows asks whether EstateIQ may use the network, allow it on **private networks**.
+1. On the PC, open **Settings › Phone** and turn on **Use EstateIQ on your phone**. If Windows asks whether EstateIQ may use the network, allow it on **private networks**.
 2. Click **Pair a phone…** and choose **Android app**. EstateIQ shows a QR code.
 3. Scan it with the phone's camera. The phone downloads `EstateIQ.apk` **from your PC** (not from a store) and installs it. Android asks once whether your browser may install apps; allow it.
 4. Open the app and scan the second QR code to pair it, then enter your master password.
@@ -59,4 +59,4 @@ Each EstateIQ for Windows carries the matching phone app. When the app finds a n
 
 ## Using a phone's browser instead
 
-Without the Android app, a phone or tablet on the same Wi-Fi can open EstateIQ in its browser at the address shown in **Settings › Phone & tablet access**, after pairing with **Pair a phone… › Browser**. The browser works only at home, and nothing is kept on the device.
+Without the Android app, a phone or tablet on the same Wi-Fi can open EstateIQ in its browser at the address shown in **Settings › Phone**, after pairing with **Pair a phone… › Browser**. The browser works only at home, and nothing is kept on the device.
