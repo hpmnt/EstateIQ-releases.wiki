@@ -49,6 +49,12 @@ Tap **Map** under the filters on the Possessions page to see where things are, o
 - **Scan a barcode** on a box or package. If you already have it, it opens. If not, the app can look the barcode up online (UPCitemdb.com) and fill in a new item with its details and product photo. **Only the barcode number is sent**, and only after you agree once. The PC never looks anything up.
 - A barcode the live camera won't read can be read from a sharp **photo of the barcode** instead.
 
+## AI on the phone
+
+If AI is set up on the PC (**Settings › AI**), the phone can use it too (0.30+): **Suggest from photos** and **Read a receipt** when you add or edit something, **Ask** on the Overview, **List from photos** in a room, **Ask** by a manual, and prices from a screenshot. The phone sends the photos or the question to EstateIQ on your PC, the PC asks the AI with its own settings, and the answer comes back. The AI server's key never goes to the phone.
+
+It works while the phone is on the same Wi-Fi as your PC and EstateIQ is open there. Away from it, the phone tells you the AI needs your PC. A request can take up to 2 minutes before the phone stops waiting. To turn it off for phones, untick **Phones can use it** in **Settings › AI** on the PC.
+
 ## Reports on the phone
 
 Reports are made on the phone and shared as a PDF through Android's share sheet (email, messages, Drive…) or printed. Every report that leaves the phone is added to the **sharing log**.

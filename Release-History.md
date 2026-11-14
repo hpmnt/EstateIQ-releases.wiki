@@ -4,6 +4,15 @@ Releases from 0.15.0 on are published at [EstateIQ-releases](https://github.com/
 
 ---
 
+## November 14 — AI on the phone
+
+### 0.30.0
+- **AI on the phone, through your PC.** If AI is set up on the PC, paired phones get Suggest from photos, Read a receipt, Ask, List from photos, Ask the manual, upkeep matching and prices from a screenshot. The phone sends the photos or question to EstateIQ on the PC; the PC asks the AI with its own settings and key and sends the answer back. The key never goes to the phone.
+- Works while the phone is on the same Wi-Fi as the PC with EstateIQ open there; otherwise the phone says the AI needs your PC.
+- Photos from a phone are checked and made again on the PC before they go to the AI. Each request is in the security log with the phone's name.
+- New in **Settings › AI**: **Phones can use it** (on unless you untick it).
+- Phones get this with their next sync; the phone app itself doesn't need an update.
+
 ## November 14 — sort by clicking a column
 
 ### 0.29.1
