@@ -6,6 +6,11 @@ Releases from 0.15.0 on are published at [EstateIQ-releases](https://github.com/
 
 ## November 13 — Find prices
 
+### 0.28.1
+- **Fixed: AI photos.** Since 0.27.0, Read a receipt, Suggest from photos and List from photos sent an empty picture, and the AI server answered "cannot identify image file". Photos are sent properly again.
+- Photos are now turned the right way up (by the camera's tag) before the AI sees them, and WebP photos work too.
+- A photo that can't be read as a picture is named ("The photo IMG_2041.jpg can't be read…") instead of the AI server's riddle.
+
 ### 0.28.0
 - **Find prices**: in Ammunition › Prices, pick a caliber and click **Find prices…**. EstateIQ opens AmmoSeek on it in its own window; click **Use these prices** in the bar at the top and your AI reads the listings. Check them and use the middle price or the average. You can sort or filter the page first, or go to a store's page in the address box.
 - The window is kept apart from EstateIQ: its own browsing session, no downloads, no pop-ups, nothing from your vault. It closes when EstateIQ locks.
