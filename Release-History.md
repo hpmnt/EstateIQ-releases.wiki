@@ -4,6 +4,11 @@ Releases from 0.15.0 on are published at [EstateIQ-releases](https://github.com/
 
 ---
 
+## November 14 — sort by clicking a column
+
+### 0.29.1
+- In the table view of Possessions, Firearms, Ammunition and Gear, click a column heading (Item, Category, Kind, Serial, Status, Location, Qty, Value…) to sort by it; click again to reverse it. An arrow shows the column and the direction, blanks always go last, and the choice is remembered.
+
 ## November 13 — maintenance checklists for non-US firearms
 
 ### 0.29.0
