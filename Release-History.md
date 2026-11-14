@@ -4,6 +4,14 @@ Releases from 0.15.0 on are published at [EstateIQ-releases](https://github.com/
 
 ---
 
+## November 13 — maintenance checklists for non-US firearms
+
+### 0.29.0
+- **34 new maintenance checklists** for firearms from outside the US, each summarized from its manual (linked): the AK family, SKS, Mosin-Nagant, Mauser 98 (Kar98k, M48, vz. 24…), Lee-Enfield, Swiss K31, FN FAL, HK91/G3/PTR-91, vz. 58, Makarov, Tokarev (and Zastava M57), Nagant revolver, Walther P38/P1, Browning Hi-Power, CZ 52, CZ 82/83, Luger P08, Webley/Enfield revolvers, Steyr pistols, Grand Power, Sako, Blaser R8, Steyr Mannlicher and AUG, CZ 600, Bren 2 and Scorpion EVO 3, HK SP5 and MR556/MR762, Beretta 80X, Walther P99 and Q series, Baikal IZH and Merkel break-actions.
+- Surplus designs include the water-flush steps for corrosive ammunition.
+- Military rifles are recognized by name even without an action filled in (Mosin, Mauser, Enfield, K31…), AK variants such as the M74 Sporter, ZPAP and SAM7 are recognized as AKs, and a Zastava M48 is no longer taken for an AK.
+- A pistol's checklist is never suggested for a rifle (the Mosin-Nagant no longer gets the Nagant revolver's).
+
 ## November 13 — Find prices
 
 ### 0.28.1
